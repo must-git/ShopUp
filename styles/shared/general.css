@@ -16,6 +16,10 @@ button {
   cursor: pointer;
 }
 
+.main {
+  min-height: 100vh;
+}
+
 select{
   height: 31px;
   cursor: pointer;

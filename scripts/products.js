@@ -62,13 +62,14 @@ function updateProductList(productsList) {
 
       const productList = document.createElement('div');
       productList.classList.add('product-list');
+      let productListHTML = '';
       productsList.forEach((product) => {
         if (product.category === category) {
           index++;
-          productList.innerHTML += `
+          productListHTML += `
             <div class="product-container">
               <div class="product-image-container">
-                <img class="product-image" src="${product.image}" data-id="${product.id}">
+                <img class="product-image" src="${product.image}" data-id="${product.id}" loading="lazy" decoding="async">
               </div>
               <div data-id="${product.id}" class="product-name limit-text-to-2-lines">
                 ${product.name}
@@ -109,17 +110,19 @@ function updateProductList(productsList) {
             </div>`;
         }
       });
+      productList.innerHTML = productListHTML;
 
       section.appendChild(title);
       section.appendChild(productList);
       document.querySelector('.all-products-sections').appendChild(section);
     });
   } else {
+    let gridHTML = '';
     productsList.forEach((product, index) => {
-      productsGrid.innerHTML += `
+      gridHTML += `
         <div class="product-container">
           <div class="product-image-container">
-            <img class="product-image" src="${product.image}" data-id="${product.id}">
+            <img class="product-image" src="${product.image}" data-id="${product.id}" loading="lazy" decoding="async">
           </div>
           <div data-id="${product.id}" class="product-name limit-text-to-2-lines">
             ${product.name}
@@ -159,6 +162,7 @@ function updateProductList(productsList) {
           </button>
         </div>`;
     });
+    productsGrid.innerHTML = gridHTML;
   }
 
   spacerGenerater();
@@ -518,23 +522,27 @@ function productDetails() {
 
 // _______________Reveal Element on Scroll__________________
 
+
 function revealEffect() {
-  window.addEventListener('scroll', reveal);
+  let revealObserver;
+  const containers = document.querySelectorAll('.product-container');
 
-  function reveal() {
-    var reveals = document.querySelectorAll('.product-container');
-    for (var i = 0; i < reveals.length; i++) {
-      var windowheight = window.innerHeight;
-      var revealtop = reveals[i].getBoundingClientRect().top;
-      var revealpoint = 150;
-
-      if (revealtop < windowheight - revealpoint) {
-        reveals[i].classList.add('product-container--visible');
-      } else {
-        reveals[i].classList.remove('product-container--visible');
-      }
-    }
+  if (!('IntersectionObserver' in window)) {
+    containers.forEach(container => container.classList.add('product-container--visible'));
+    return;
   }
+
+  if (revealObserver) revealObserver.disconnect();
+
+  revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('product-container--visible');
+      revealObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -150px 0px' });
+
+  containers.forEach(container => revealObserver.observe(container));
 }
 
 // ________________________________________________________

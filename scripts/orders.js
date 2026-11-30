@@ -59,7 +59,7 @@ function updateOrders() {
         let html = `
         <div class="orderItem">
           <div class="product-image-container">
-            <img src="${product.imageUrl}">
+            <img src="${product.imageUrl}" loading="lazy" decoding="async">
           </div>
     
           <div class="product-details">

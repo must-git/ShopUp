@@ -403,10 +403,14 @@ section {
     justify-content: center;
 }
 
-.info-details li i {
+.info-details li svg {
     background: #15c785;
+    color: #fff;
     padding: 12px;
     border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    box-sizing: content-box;
 }
 
 .info-details li a {
@@ -428,18 +432,20 @@ section {
     display: inline-block;
 }
 
-.social-icons li i {
+.social-icons li svg {
     background: #15c785;
     color: #fff;
     padding: 15px;
-    font-size: 20px;
     border-radius: 22%;
     margin: 0px 5px;
     cursor: pointer;
     transition: all .5s;
+    width: 20px;
+    height: 20px;
+    box-sizing: content-box;
 }
 
-.social-icons li i:hover {
+.social-icons li svg:hover {
     background: #fff;
     color: #000000;
 }

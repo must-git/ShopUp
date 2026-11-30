@@ -10,7 +10,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="preload" as="image" href="./images/shop-up-hero-section.jpg" media="(min-width: 697px)" fetchpriority="high">
+    <link rel="preload" as="image" href="./images/shop-up-mobile-hero-section.jpg" media="(max-width: 696px)" fetchpriority="high">
 
     <link rel="stylesheet" href="./styles/principal.css">
     <link rel="stylesheet" href="./styles/footer.css">
@@ -31,7 +33,7 @@
 
             <div class="nav-container">
                 <ul class="nav">
-                    <a href=".principal.html#home" class="nav-choice">
+                    <a href="./principal.html#home" class="nav-choice">
                         <li>Home</li>
                     </a>
                     <a href="./principal.html#products" class="nav-choice">
@@ -113,7 +115,7 @@
 
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/Clothing.jpg" />
+                        <img src="./images/Clothing.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Garments & Wear Articles</p>
@@ -125,7 +127,7 @@
                 </div>
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/Kitchen.jpg" />
+                        <img src="./images/Kitchen.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Kitchenware</p>
@@ -137,7 +139,7 @@
                 </div>
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/sport.jpg" />
+                        <img src="./images/sport.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Sportswear & Sports equipment</p>
@@ -149,7 +151,7 @@
                 </div>
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/accessoir.jpg" />
+                        <img src="./images/accessoir.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Accessories Articles</p>
@@ -161,7 +163,7 @@
                 </div>
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/Footwear.jpg" />
+                        <img src="./images/Footwear.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Shoes & slippers</p>
@@ -173,7 +175,7 @@
                 </div>
                 <div class="produits-card">
                     <div class="produits-image">
-                        <img src="./images/Electrics.jpg" />
+                        <img src="./images/Electrics.jpg" loading="lazy" decoding="async" />
                     </div>
                     <div class="produits-info">
                         <p class="produits-category">Electronic devices</p>
@@ -188,7 +190,7 @@
 
         <section class="about-section" id="about">
             <div>
-                <img src="./images/shop-up-mobile-logo-with-shadow.png" alt="" class="IMAGE">
+                <img src="./images/shop-up-mobile-logo-with-shadow.png" alt="" class="IMAGE" loading="lazy" decoding="async">
             </div>
 
             <div>
@@ -222,22 +224,22 @@
                     <h3 class="info-sub-title">Fill up the form and our Team will get back to you within 24 hours</h3>
                     <ul class="info-details">
                         <li>
-                            <i class="fas fa-phone-alt"></i>
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1.1.5 1.1 1.1V20c0 .6-.5 1.1-1.1 1.1C10.7 21.1 2.9 13.3 2.9 4.1 2.9 3.5 3.4 3 4 3h3.3c.6 0 1.1.5 1.1 1.1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.2 2.2z"/></svg>
                             <span>Phone:</span> <a href="">(+212)000000000</a>
                         </li>
                         <li>
-                            <i class="fas fa-paper-plane"></i>
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7Z"/></svg>
                             <span>Email:</span> <a href="">support@shopup.com</a>
                         </li>
                         <li>
-                            <i class="fab fa-linkedin-in"></i>
+                            <svg class="contact-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg>
                             <span>LinkedIn:</span> <a href="">SHOP UP</a>
                         </li>
                     </ul>
                     <ul class="social-icons">
-                        <li><a href=""><i class="fab fa-facebook"></i></a></li>
-                        <li><a href=""><i class="fab fa-instagram"></i></a></li>
-                        <li><a href=""><i class="fab fa-linkedin-in"></i></a></li>
+                        <li><a href=""><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M13 22v-8h2.7l.4-3H13V9.1c0-.9.3-1.5 1.6-1.5H16V5.1C15.7 5.1 14.7 5 13.5 5 11 5 9.3 6.5 9.3 9.4V11H7v3h2.3v8z"/></svg></a></li>
+                        <li><a href=""><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+                        <li><a href=""><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21H9z"/></svg></a></li>
                     </ul>
                 </div>
                 <div class="form-wrap">

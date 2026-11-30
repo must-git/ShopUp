@@ -1,5 +1,3 @@
-import { products } from "./data.js";
-
 export function findProdCart(productId,productColor) {
   let i;
   for (i = 0; i < cart.length; i++) {

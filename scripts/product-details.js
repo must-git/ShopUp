@@ -12,7 +12,7 @@ function product(id) {
       <div class="product-info-container">
       
       <div class="product-img-container">
-      <img src="${p.image}" class="product-image">
+      <img src="${p.image}" class="product-image" decoding="async">
       </div>
       <div class="product-details-container">
       <div class="product-name">${p.name}</div>
@@ -126,7 +126,7 @@ function product(id) {
           document.querySelector('.products-grid').innerHTML += `
           <div class="product-container">
             <div class="product-image-container">
-              <img class="product-related-image" src="${product.image}" data-id="${product.id}">
+              <img class="product-related-image" src="${product.image}" data-id="${product.id}" loading="lazy" decoding="async">
             </div>
       
             <div data-id="${product.id}" class="product-related-name limit-text-to-2-lines">
